@@ -44,6 +44,8 @@ Le moteur de jeu respecte l'ensemble des règles officielles des échecs et prop
 
 ### Démarrage
 
+## Les builds préfaits sont dans Releases
+
 Suivez ces instructions pour compiler et lancer le projet sur votre machine.
 **Prérequis**
 
@@ -170,5 +172,3 @@ Si la fenetre n'est pas de la taille que vous souhaitez pour pouvez la modifier 
 Vous pouvez également y modifier différent paramètres.
 
 ---
-
-Ce projet a été créé par Loïc PORTOIS, Abel MARQUET et Baptiste GUILBERT.
