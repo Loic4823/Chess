@@ -2,7 +2,6 @@
 
 Un jeu d'échecs complet développé en C, utilisant la bibliothèque SDL2 pour l'interface graphique. Le projet inclut une intelligence artificielle (IA) capable de jouer contre l'utilisateur, un système de sauvegarde, et une interface graphique soignée.
 
-(Pensez à ajouter ici une capture d'écran de votre jeu en action !)
 **Table des matières**
 
 1. À propos du projet
